@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+
+.cv-container {
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Cột trái */
+.left-column {
+  width: 35%;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+.avatar img {
+  width: 150px;
+  justify-content: center;
+  border-radius: 10%;
+  margin-bottom: 10px;
+}
+
+.left-column h2 {
+  margin-top: 0;
+}
+
+.left-column .job-title {
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.left-column .section {
+  margin-bottom: 20px;
+}
+
+.left-column ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.left-column ul li {
+  background-color: #34495e;
+  margin-bottom: 5px;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+/* Cột phải */
+.right-column {
+  width: 65%;
+  padding: 20px;
+  color: #333;
+}
+
+.right-column .section {
+  margin-bottom: 30px;
+}
+.right-column P {
+  color: #2c3e50;
+  border-bottom: 2px solid #f6d8d8;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+.right-column h3 {
+  color: #2c3e50;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.right-column ul {
+  padding-left: 20px;
+}
